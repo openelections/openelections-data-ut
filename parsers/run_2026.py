@@ -24,20 +24,35 @@ SALT_LAKE = "salt_lake"
 #   - xlsx Statement of Votes Cast (Salt Lake): salt_lake
 SOVC_2D = {"davis", "summit", "uintah"}
 
+# General-election counties needing bespoke precinct parsers (2D SOVC / xlsx).
+GENERAL_SPECIAL = {"davis", "summit", "uintah", "salt_lake"}
+
 ALL_COUNTIES = list(C.COUNTY_DISPLAY.keys())
 
 
 def _summary_parser(county):
-    if county == SALT_LAKE:
+    if county == SALT_LAKE and C.ELECTION_TYPE == "general":
+        import p2026_saltlake_general as P
+    elif county == SALT_LAKE:
         import p2026_saltlake as P
+    elif C.ELECTION_TYPE == "general":
+        import p2026_general as P
     else:
         import p2026_electionware as P
     return P
 
 
 def _precinct_parser(county):
-    if county == SALT_LAKE:
+    if county == SALT_LAKE and C.ELECTION_TYPE == "general":
+        import p2026_saltlake_general as P
+    elif county == SALT_LAKE:
         import p2026_saltlake as P
+    elif C.ELECTION_TYPE == "general" and county in ("summit", "uintah"):
+        import p2026_sovc_general as P
+    elif C.ELECTION_TYPE == "general" and county == "davis":
+        import p2026_davis_xlsx as P
+    elif C.ELECTION_TYPE == "general" and county not in GENERAL_SPECIAL:
+        import p2026_general as P
     elif county in SOVC_2D:
         import p2026_sovc as P
     elif county == "box_elder":
@@ -84,6 +99,12 @@ def run_precinct(county):
         rows, nfixed = C.reconcile_candidate_names(rows, ccsv)
         if nfixed:
             print(f"[{county}] name-reconcile: fixed {nfixed} candidate name(s)")
+        if C.ELECTION_TYPE == "general" and (C.needs_ocr(src) or county in C.FORCE_OCR_COUNTIES):
+            rows, n_off, n_cand = C.repair_against_summary(rows, ccsv)
+        else:
+            n_off = n_cand = 0
+        if n_off or n_cand:
+            print(f"[{county}] summary-repair: {n_off} contest fix(es), {n_cand} candidate fix(es)")
     C.write_csv(rows, pcsv, precinct=True)
     issues = C.sanity_check(pcsv, precinct=True)
     n = len(rows)

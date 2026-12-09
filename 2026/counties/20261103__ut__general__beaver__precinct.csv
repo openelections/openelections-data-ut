@@ -1,0 +1,490 @@
+county,precinct,office,district,party,candidate,votes
+Beaver,01BV01:1,Attorney,,,No,145
+Beaver,01BV01:1,Attorney,,,Yes,291
+Beaver,01BV01:1,Ballots Cast,,,,465
+Beaver,01BV01:1,Ballots Cast Blank,,,,1
+Beaver,01BV01:1,Constitutional Amendment A,,,Against,140
+Beaver,01BV01:1,Constitutional Amendment A,,,For,290
+Beaver,01BV01:1,Constitutional Amendment B,,,Against,221
+Beaver,01BV01:1,Constitutional Amendment B,,,For,214
+Beaver,01BV01:1,County Clerk/Auditor,,REP,Ginger McMullin,412
+Beaver,01BV01:1,County Commission Seat A,,REP,Jonathan L. Caldwell,343
+Beaver,01BV01:1,County Commission Seat B,,REP,Brandon Yardley,365
+Beaver,01BV01:1,County Sheriff,,REP,Cody V Black,388
+Beaver,01BV01:1,Registered Voters,,,,837
+Beaver,01BV01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,66
+Beaver,01BV01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,305
+Beaver,01BV01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,58
+Beaver,01BV01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,313
+Beaver,01BV01:1,Retain Eric Russell Gentry,,,No,61
+Beaver,01BV01:1,Retain Eric Russell Gentry,,,Yes,319
+Beaver,01BV01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,57
+Beaver,01BV01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,317
+Beaver,01BV01:1,Retain Jay Winward,,,No,83
+Beaver,01BV01:1,Retain Jay Winward,,,Yes,298
+Beaver,01BV01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,69
+Beaver,01BV01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,312
+Beaver,01BV01:1,Retain John David Luthy - Court of Appeals of Utah,,,No,67
+Beaver,01BV01:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,308
+Beaver,01BV01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,64
+Beaver,01BV01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,315
+Beaver,01BV01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,66
+Beaver,01BV01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,312
+Beaver,01BV01:1,State House,70,DEM,Stacey D. Pendergraft,47
+Beaver,01BV01:1,State House,70,FWD,Zeno B. Parry,6
+Beaver,01BV01:1,State House,70,REP,Carl R. Albrecht,392
+Beaver,01BV01:1,State School Board,14,REP,Linda Hanks,379
+Beaver,01BV01:1,State Senate,28,DEM,Richard S Robillard,44
+Beaver,01BV01:1,State Senate,28,REP,Evan J Vickers,407
+Beaver,01BV01:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01BV01:1,U.S. House,3,UNA,Ayden Scott,2
+Beaver,01BV01:1,U.S. House,3,CON,Cassie Easley,6
+Beaver,01BV01:1,U.S. House,3,DEM,Kent S. Udell,53
+Beaver,01BV01:1,U.S. House,3,LIB,Michael R. Stoddard,7
+Beaver,01BV01:1,U.S. House,3,REP,Celeste Maloy,385
+Beaver,01BV02:1,Attorney,,,No,160
+Beaver,01BV02:1,Attorney,,,Yes,225
+Beaver,01BV02:1,Ballots Cast,,,,403
+Beaver,01BV02:1,Ballots Cast Blank,,,,0
+Beaver,01BV02:1,Constitutional Amendment A,,,Against,143
+Beaver,01BV02:1,Constitutional Amendment A,,,For,244
+Beaver,01BV02:1,Constitutional Amendment B,,,Against,177
+Beaver,01BV02:1,Constitutional Amendment B,,,For,207
+Beaver,01BV02:1,County Clerk/Auditor,,REP,Ginger McMullin,347
+Beaver,01BV02:1,County Commission Seat A,,REP,Jonathan L. Caldwell,298
+Beaver,01BV02:1,County Commission Seat B,,REP,Brandon Yardley,327
+Beaver,01BV02:1,County Sheriff,,REP,Cody V Black,339
+Beaver,01BV02:1,Registered Voters,,,,742
+Beaver,01BV02:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,70
+Beaver,01BV02:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,269
+Beaver,01BV02:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,60
+Beaver,01BV02:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,277
+Beaver,01BV02:1,Retain Eric Russell Gentry,,,No,64
+Beaver,01BV02:1,Retain Eric Russell Gentry,,,Yes,273
+Beaver,01BV02:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,63
+Beaver,01BV02:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,274
+Beaver,01BV02:1,Retain Jay Winward,,,No,80
+Beaver,01BV02:1,Retain Jay Winward,,,Yes,261
+Beaver,01BV02:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,75
+Beaver,01BV02:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,267
+Beaver,01BV02:1,Retain John David Luthy - Court of Appeals of Utah,,,No,69
+Beaver,01BV02:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,273
+Beaver,01BV02:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,67
+Beaver,01BV02:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,275
+Beaver,01BV02:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,71
+Beaver,01BV02:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,270
+Beaver,01BV02:1,State House,70,DEM,Stacey D. Pendergraft,45
+Beaver,01BV02:1,State House,70,FWD,Zeno B. Parry,3
+Beaver,01BV02:1,State House,70,REP,Carl R. Albrecht,339
+Beaver,01BV02:1,State School Board,14,REP,Linda Hanks,334
+Beaver,01BV02:1,State Senate,28,DEM,Richard S Robillard,50
+Beaver,01BV02:1,State Senate,28,REP,Evan J Vickers,343
+Beaver,01BV02:1,U.S. House,3,UNA,Adonis Hooslyn,1
+Beaver,01BV02:1,U.S. House,3,UNA,Ayden Scott,4
+Beaver,01BV02:1,U.S. House,3,CON,Cassie Easley,11
+Beaver,01BV02:1,U.S. House,3,DEM,Kent S. Udell,46
+Beaver,01BV02:1,U.S. House,3,LIB,Michael R. Stoddard,2
+Beaver,01BV02:1,U.S. House,3,REP,Celeste Maloy,326
+Beaver,01BV03:1,Attorney,,,No,65
+Beaver,01BV03:1,Attorney,,,Yes,67
+Beaver,01BV03:1,Ballots Cast,,,,137
+Beaver,01BV03:1,Ballots Cast Blank,,,,0
+Beaver,01BV03:1,Constitutional Amendment A,,,Against,47
+Beaver,01BV03:1,Constitutional Amendment A,,,For,82
+Beaver,01BV03:1,Constitutional Amendment B,,,Against,46
+Beaver,01BV03:1,Constitutional Amendment B,,,For,84
+Beaver,01BV03:1,County Clerk/Auditor,,REP,Ginger McMullin,128
+Beaver,01BV03:1,County Commission Seat A,,REP,Jonathan L. Caldwell,112
+Beaver,01BV03:1,County Commission Seat B,,REP,Brandon Yardley,116
+Beaver,01BV03:1,County Sheriff,,REP,Cody V Black,112
+Beaver,01BV03:1,Registered Voters,,,,246
+Beaver,01BV03:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,23
+Beaver,01BV03:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,102
+Beaver,01BV03:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,22
+Beaver,01BV03:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,103
+Beaver,01BV03:1,Retain Eric Russell Gentry,,,No,22
+Beaver,01BV03:1,Retain Eric Russell Gentry,,,Yes,102
+Beaver,01BV03:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,21
+Beaver,01BV03:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,104
+Beaver,01BV03:1,Retain Jay Winward,,,No,27
+Beaver,01BV03:1,Retain Jay Winward,,,Yes,97
+Beaver,01BV03:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,31
+Beaver,01BV03:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,94
+Beaver,01BV03:1,Retain John David Luthy - Court of Appeals of Utah,,,No,25
+Beaver,01BV03:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,99
+Beaver,01BV03:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,17
+Beaver,01BV03:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,107
+Beaver,01BV03:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,18
+Beaver,01BV03:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,106
+Beaver,01BV03:1,State House,70,DEM,Stacey D. Pendergraft,10
+Beaver,01BV03:1,State House,70,FWD,Zeno B. Parry,1
+Beaver,01BV03:1,State House,70,REP,Carl R. Albrecht,123
+Beaver,01BV03:1,State School Board,14,REP,Linda Hanks,120
+Beaver,01BV03:1,State Senate,28,DEM,Richard S Robillard,6
+Beaver,01BV03:1,State Senate,28,REP,Evan J Vickers,129
+Beaver,01BV03:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01BV03:1,U.S. House,3,UNA,Ayden Scott,5
+Beaver,01BV03:1,U.S. House,3,CON,Cassie Easley,5
+Beaver,01BV03:1,U.S. House,3,DEM,Kent S. Udell,10
+Beaver,01BV03:1,U.S. House,3,LIB,Michael R. Stoddard,1
+Beaver,01BV03:1,U.S. House,3,REP,Celeste Maloy,110
+Beaver,01BV04:1,Attorney,,,No,121
+Beaver,01BV04:1,Attorney,,,Yes,192
+Beaver,01BV04:1,Ballots Cast,,,,341
+Beaver,01BV04:1,Ballots Cast Blank,,,,0
+Beaver,01BV04:1,Constitutional Amendment A,,,Against,122
+Beaver,01BV04:1,Constitutional Amendment A,,,For,200
+Beaver,01BV04:1,Constitutional Amendment B,,,Against,150
+Beaver,01BV04:1,Constitutional Amendment B,,,For,183
+Beaver,01BV04:1,County Clerk/Auditor,,REP,Ginger McMullin,303
+Beaver,01BV04:1,County Commission Seat A,,REP,Jonathan L. Caldwell,258
+Beaver,01BV04:1,County Commission Seat B,,REP,Brandon Yardley,275
+Beaver,01BV04:1,County Sheriff,,REP,Cody V Black,280
+Beaver,01BV04:1,Registered Voters,,,,541
+Beaver,01BV04:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,67
+Beaver,01BV04:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,201
+Beaver,01BV04:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,61
+Beaver,01BV04:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,208
+Beaver,01BV04:1,Retain Eric Russell Gentry,,,No,67
+Beaver,01BV04:1,Retain Eric Russell Gentry,,,Yes,198
+Beaver,01BV04:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,69
+Beaver,01BV04:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,202
+Beaver,01BV04:1,Retain Jay Winward,,,No,75
+Beaver,01BV04:1,Retain Jay Winward,,,Yes,190
+Beaver,01BV04:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,72
+Beaver,01BV04:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,197
+Beaver,01BV04:1,Retain John David Luthy - Court of Appeals of Utah,,,No,74
+Beaver,01BV04:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,196
+Beaver,01BV04:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,64
+Beaver,01BV04:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,205
+Beaver,01BV04:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,61
+Beaver,01BV04:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,206
+Beaver,01BV04:1,State House,70,DEM,Stacey D. Pendergraft,37
+Beaver,01BV04:1,State House,70,FWD,Zeno B. Parry,2
+Beaver,01BV04:1,State House,70,REP,Carl R. Albrecht,294
+Beaver,01BV04:1,State School Board,14,REP,Linda Hanks,281
+Beaver,01BV04:1,State Senate,28,DEM,Richard S Robillard,40
+Beaver,01BV04:1,State Senate,28,REP,Evan J Vickers,295
+Beaver,01BV04:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01BV04:1,U.S. House,3,UNA,Ayden Scott,4
+Beaver,01BV04:1,U.S. House,3,CON,Cassie Easley,13
+Beaver,01BV04:1,U.S. House,3,DEM,Kent S. Udell,37
+Beaver,01BV04:1,U.S. House,3,LIB,Michael R. Stoddard,3
+Beaver,01BV04:1,U.S. House,3,REP,Celeste Maloy,277
+Beaver,01FO01:1,Ballots Cast,,,,0
+Beaver,01FO01:1,Ballots Cast Blank,,,,0
+Beaver,01FO01:1,Registered Voters,,,,3
+Beaver,01FO01:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01FO01:1,U.S. House,3,UNA,Ayden Scott,0
+Beaver,01FO01:1,U.S. House,3,CON,Cassie Easley,0
+Beaver,01FO01:1,U.S. House,3,DEM,Kent S. Udell,0
+Beaver,01FO01:1,U.S. House,3,LIB,Michael R. Stoddard,0
+Beaver,01FO01:1,U.S. House,3,REP,Celeste Maloy,0
+Beaver,01GR01:1,Attorney,,,No,36
+Beaver,01GR01:1,Attorney,,,Yes,34
+Beaver,01GR01:1,Ballots Cast,,,,72
+Beaver,01GR01:1,Ballots Cast Blank,,,,0
+Beaver,01GR01:1,Beaver School Board 4,,,Joel M. Slade,52
+Beaver,01GR01:1,Constitutional Amendment A,,,Against,30
+Beaver,01GR01:1,Constitutional Amendment A,,,For,41
+Beaver,01GR01:1,Constitutional Amendment B,,,Against,38
+Beaver,01GR01:1,Constitutional Amendment B,,,For,33
+Beaver,01GR01:1,County Clerk/Auditor,,REP,Ginger McMullin,60
+Beaver,01GR01:1,County Commission Seat A,,REP,Jonathan L. Caldwell,64
+Beaver,01GR01:1,County Commission Seat B,,REP,Brandon Yardley,53
+Beaver,01GR01:1,County Sheriff,,REP,Cody V Black,58
+Beaver,01GR01:1,Registered Voters,,,,149
+Beaver,01GR01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,13
+Beaver,01GR01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,47
+Beaver,01GR01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,9
+Beaver,01GR01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,51
+Beaver,01GR01:1,Retain Eric Russell Gentry,,,No,8
+Beaver,01GR01:1,Retain Eric Russell Gentry,,,Yes,53
+Beaver,01GR01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,10
+Beaver,01GR01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,49
+Beaver,01GR01:1,Retain Jay Winward,,,No,19
+Beaver,01GR01:1,Retain Jay Winward,,,Yes,43
+Beaver,01GR01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,13
+Beaver,01GR01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,50
+Beaver,01GR01:1,Retain John David Luthy - Court of Appeals of Utah,,,No,13
+Beaver,01GR01:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,48
+Beaver,01GR01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,9
+Beaver,01GR01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,52
+Beaver,01GR01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,8
+Beaver,01GR01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,53
+Beaver,01GR01:1,State House,70,DEM,Stacey D. Pendergraft,8
+Beaver,01GR01:1,State House,70,FWD,Zeno B. Parry,1
+Beaver,01GR01:1,State House,70,REP,Carl R. Albrecht,61
+Beaver,01GR01:1,State School Board,14,REP,Linda Hanks,61
+Beaver,01GR01:1,State Senate,28,DEM,Richard S Robillard,7
+Beaver,01GR01:1,State Senate,28,REP,Evan J Vickers,64
+Beaver,01GR01:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01GR01:1,U.S. House,3,UNA,Ayden Scott,1
+Beaver,01GR01:1,U.S. House,3,CON,Cassie Easley,1
+Beaver,01GR01:1,U.S. House,3,DEM,Kent S. Udell,5
+Beaver,01GR01:1,U.S. House,3,LIB,Michael R. Stoddard,4
+Beaver,01GR01:1,U.S. House,3,REP,Celeste Maloy,60
+Beaver,01ML01:1,Attorney,,,No,37
+Beaver,01ML01:1,Attorney,,,Yes,19
+Beaver,01ML01:1,Ballots Cast,,,,62
+Beaver,01ML01:1,Ballots Cast Blank,,,,0
+Beaver,01ML01:1,Beaver School Board 5,,,Troy Netto,55
+Beaver,01ML01:1,Constitutional Amendment A,,,Against,25
+Beaver,01ML01:1,Constitutional Amendment A,,,For,29
+Beaver,01ML01:1,Constitutional Amendment B,,,Against,27
+Beaver,01ML01:1,Constitutional Amendment B,,,For,32
+Beaver,01ML01:1,County Clerk/Auditor,,REP,Ginger McMullin,49
+Beaver,01ML01:1,County Commission Seat A,,REP,Jonathan L. Caldwell,54
+Beaver,01ML01:1,County Commission Seat B,,REP,Brandon Yardley,47
+Beaver,01ML01:1,County Sheriff,,REP,Cody V Black,48
+Beaver,01ML01:1,Registered Voters,,,,112
+Beaver,01ML01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,15
+Beaver,01ML01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,35
+Beaver,01ML01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,15
+Beaver,01ML01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,35
+Beaver,01ML01:1,Retain Eric Russell Gentry,,,No,15
+Beaver,01ML01:1,Retain Eric Russell Gentry,,,Yes,35
+Beaver,01ML01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,16
+Beaver,01ML01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,34
+Beaver,01ML01:1,Retain Jay Winward,,,No,15
+Beaver,01ML01:1,Retain Jay Winward,,,Yes,35
+Beaver,01ML01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,15
+Beaver,01ML01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,35
+Beaver,01ML01:1,Retain John David Luthy - Court of Appeals of Utah,,,No,14
+Beaver,01ML01:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,36
+Beaver,01ML01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,14
+Beaver,01ML01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,36
+Beaver,01ML01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,14
+Beaver,01ML01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,35
+Beaver,01ML01:1,State House,70,DEM,Stacey D. Pendergraft,21
+Beaver,01ML01:1,State House,70,FWD,Zeno B. Parry,3
+Beaver,01ML01:1,State House,70,REP,Carl R. Albrecht,36
+Beaver,01ML01:1,State School Board,14,REP,Linda Hanks,45
+Beaver,01ML01:1,State Senate,28,DEM,Richard S Robillard,22
+Beaver,01ML01:1,State Senate,28,REP,Evan J Vickers,36
+Beaver,01ML01:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01ML01:1,U.S. House,3,UNA,Ayden Scott,1
+Beaver,01ML01:1,U.S. House,3,CON,Cassie Easley,2
+Beaver,01ML01:1,U.S. House,3,DEM,Kent S. Udell,19
+Beaver,01ML01:1,U.S. House,3,LIB,Michael R. Stoddard,2
+Beaver,01ML01:1,U.S. House,3,REP,Celeste Maloy,35
+Beaver,01ML02:1,Attorney,,,No,92
+Beaver,01ML02:1,Attorney,,,Yes,170
+Beaver,01ML02:1,Ballots Cast,,,,275
+Beaver,01ML02:1,Ballots Cast Blank,,,,0
+Beaver,01ML02:1,Beaver School Board 5,,,Troy Netto,246
+Beaver,01ML02:1,Constitutional Amendment A,,,Against,107
+Beaver,01ML02:1,Constitutional Amendment A,,,For,151
+Beaver,01ML02:1,Constitutional Amendment B,,,Against,134
+Beaver,01ML02:1,Constitutional Amendment B,,,For,130
+Beaver,01ML02:1,County Clerk/Auditor,,REP,Ginger McMullin,241
+Beaver,01ML02:1,County Commission Seat A,,REP,Jonathan L. Caldwell,220
+Beaver,01ML02:1,County Commission Seat B,,REP,Brandon Yardley,220
+Beaver,01ML02:1,County Sheriff,,REP,Cody V Black,227
+Beaver,01ML02:1,Registered Voters,,,,541
+Beaver,01ML02:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,69
+Beaver,01ML02:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,163
+Beaver,01ML02:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,65
+Beaver,01ML02:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,167
+Beaver,01ML02:1,Retain Eric Russell Gentry,,,No,63
+Beaver,01ML02:1,Retain Eric Russell Gentry,,,Yes,165
+Beaver,01ML02:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,64
+Beaver,01ML02:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,167
+Beaver,01ML02:1,Retain Jay Winward,,,No,72
+Beaver,01ML02:1,Retain Jay Winward,,,Yes,159
+Beaver,01ML02:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,62
+Beaver,01ML02:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,173
+Beaver,01ML02:1,Retain John David Luthy - Court of Appeals of Utah,,,No,69
+Beaver,01ML02:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,161
+Beaver,01ML02:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,65
+Beaver,01ML02:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,167
+Beaver,01ML02:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,66
+Beaver,01ML02:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,164
+Beaver,01ML02:1,State House,70,DEM,Stacey D. Pendergraft,79
+Beaver,01ML02:1,State House,70,FWD,Zeno B. Parry,5
+Beaver,01ML02:1,State House,70,REP,Carl R. Albrecht,181
+Beaver,01ML02:1,State School Board,14,REP,Linda Hanks,215
+Beaver,01ML02:1,State Senate,28,DEM,Richard S Robillard,75
+Beaver,01ML02:1,State Senate,28,REP,Evan J Vickers,193
+Beaver,01ML02:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01ML02:1,U.S. House,3,UNA,Ayden Scott,6
+Beaver,01ML02:1,U.S. House,3,CON,Cassie Easley,16
+Beaver,01ML02:1,U.S. House,3,DEM,Kent S. Udell,84
+Beaver,01ML02:1,U.S. House,3,LIB,Michael R. Stoddard,2
+Beaver,01ML02:1,U.S. House,3,REP,Celeste Maloy,162
+Beaver,01ML02:2,Attorney,,,No,0
+Beaver,01ML02:2,Attorney,,,Yes,0
+Beaver,01ML02:2,Ballots Cast,,,,0
+Beaver,01ML02:2,Ballots Cast Blank,,,,0
+Beaver,01ML02:2,Beaver School Board 5,,,Troy Netto,0
+Beaver,01ML02:2,Constitutional Amendment A,,,Against,0
+Beaver,01ML02:2,Constitutional Amendment A,,,For,0
+Beaver,01ML02:2,Constitutional Amendment B,,,Against,0
+Beaver,01ML02:2,Constitutional Amendment B,,,For,0
+Beaver,01ML02:2,County Clerk/Auditor,,REP,Ginger McMullin,0
+Beaver,01ML02:2,County Commission Seat A,,REP,Jonathan L. Caldwell,0
+Beaver,01ML02:2,County Commission Seat B,,REP,Brandon Yardley,0
+Beaver,01ML02:2,County Sheriff,,REP,Cody V Black,0
+Beaver,01ML02:2,Registered Voters,,,,0
+Beaver,01ML02:2,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,Retain Eric Russell Gentry,,,No,0
+Beaver,01ML02:2,Retain Eric Russell Gentry,,,Yes,0
+Beaver,01ML02:2,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,Retain Jay Winward,,,No,0
+Beaver,01ML02:2,Retain Jay Winward,,,Yes,0
+Beaver,01ML02:2,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,0
+Beaver,01ML02:2,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,0
+Beaver,01ML02:2,Retain John David Luthy - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain John David Luthy - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,0
+Beaver,01ML02:2,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,0
+Beaver,01ML02:2,State House,70,DEM,Stacey D. Pendergraft,0
+Beaver,01ML02:2,State House,70,FWD,Zeno B. Parry,0
+Beaver,01ML02:2,State House,70,REP,Carl R. Albrecht,0
+Beaver,01ML02:2,State School Board,14,REP,Linda Hanks,0
+Beaver,01ML02:2,State Senate,28,DEM,Richard S Robillard,0
+Beaver,01ML02:2,State Senate,28,REP,Evan J Vickers,0
+Beaver,01ML02:2,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01ML02:2,U.S. House,3,UNA,Ayden Scott,0
+Beaver,01ML02:2,U.S. House,3,CON,Cassie Easley,0
+Beaver,01ML02:2,U.S. House,3,DEM,Kent S. Udell,0
+Beaver,01ML02:2,U.S. House,3,LIB,Michael R. Stoddard,0
+Beaver,01ML02:2,U.S. House,3,REP,Celeste Maloy,0
+Beaver,01ML03:1,Attorney,,,No,30
+Beaver,01ML03:1,Attorney,,,Yes,48
+Beaver,01ML03:1,Ballots Cast,,,,83
+Beaver,01ML03:1,Ballots Cast Blank,,,,0
+Beaver,01ML03:1,Beaver School Board 4,,,Joel M. Slade,78
+Beaver,01ML03:1,Constitutional Amendment A,,,Against,36
+Beaver,01ML03:1,Constitutional Amendment A,,,For,43
+Beaver,01ML03:1,Constitutional Amendment B,,,Against,45
+Beaver,01ML03:1,Constitutional Amendment B,,,For,35
+Beaver,01ML03:1,County Clerk/Auditor,,REP,Ginger McMullin,74
+Beaver,01ML03:1,County Commission Seat A,,REP,Jonathan L. Caldwell,73
+Beaver,01ML03:1,County Commission Seat B,,REP,Brandon Yardley,71
+Beaver,01ML03:1,County Sheriff,,REP,Cody V Black,70
+Beaver,01ML03:1,Registered Voters,,,,152
+Beaver,01ML03:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,11
+Beaver,01ML03:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,62
+Beaver,01ML03:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,14
+Beaver,01ML03:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,59
+Beaver,01ML03:1,Retain Eric Russell Gentry,,,No,12
+Beaver,01ML03:1,Retain Eric Russell Gentry,,,Yes,61
+Beaver,01ML03:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,14
+Beaver,01ML03:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,59
+Beaver,01ML03:1,Retain Jay Winward,,,No,16
+Beaver,01ML03:1,Retain Jay Winward,,,Yes,56
+Beaver,01ML03:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,11
+Beaver,01ML03:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,62
+Beaver,01ML03:1,Retain John David Luthy - Court of Appeals of Utah,,,No,11
+Beaver,01ML03:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,62
+Beaver,01ML03:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,11
+Beaver,01ML03:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,64
+Beaver,01ML03:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,12
+Beaver,01ML03:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,61
+Beaver,01ML03:1,State House,70,DEM,Stacey D. Pendergraft,17
+Beaver,01ML03:1,State House,70,FWD,Zeno B. Parry,0
+Beaver,01ML03:1,State House,70,REP,Carl R. Albrecht,66
+Beaver,01ML03:1,State School Board,14,REP,Linda Hanks,72
+Beaver,01ML03:1,State Senate,28,DEM,Richard S Robillard,14
+Beaver,01ML03:1,State Senate,28,REP,Evan J Vickers,69
+Beaver,01ML03:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01ML03:1,U.S. House,3,UNA,Ayden Scott,0
+Beaver,01ML03:1,U.S. House,3,CON,Cassie Easley,8
+Beaver,01ML03:1,U.S. House,3,DEM,Kent S. Udell,17
+Beaver,01ML03:1,U.S. House,3,LIB,Michael R. Stoddard,1
+Beaver,01ML03:1,U.S. House,3,REP,Celeste Maloy,55
+Beaver,01MV01:1,Attorney,,,No,123
+Beaver,01MV01:1,Attorney,,,Yes,140
+Beaver,01MV01:1,Ballots Cast,,,,280
+Beaver,01MV01:1,Ballots Cast Blank,,,,0
+Beaver,01MV01:1,Beaver School Board 4,,,Joel M. Slade,231
+Beaver,01MV01:1,Constitutional Amendment A,,,Against,114
+Beaver,01MV01:1,Constitutional Amendment A,,,For,149
+Beaver,01MV01:1,Constitutional Amendment B,,,Against,149
+Beaver,01MV01:1,Constitutional Amendment B,,,For,113
+Beaver,01MV01:1,County Clerk/Auditor,,REP,Ginger McMullin,251
+Beaver,01MV01:1,County Commission Seat A,,REP,Jonathan L. Caldwell,217
+Beaver,01MV01:1,County Commission Seat B,,REP,Brandon Yardley,221
+Beaver,01MV01:1,County Sheriff,,REP,Cody V Black,232
+Beaver,01MV01:1,Registered Voters,,,,524
+Beaver,01MV01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,57
+Beaver,01MV01:1,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,181
+Beaver,01MV01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,46
+Beaver,01MV01:1,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,193
+Beaver,01MV01:1,Retain Eric Russell Gentry,,,No,48
+Beaver,01MV01:1,Retain Eric Russell Gentry,,,Yes,191
+Beaver,01MV01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,48
+Beaver,01MV01:1,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,191
+Beaver,01MV01:1,Retain Jay Winward,,,No,62
+Beaver,01MV01:1,Retain Jay Winward,,,Yes,178
+Beaver,01MV01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,59
+Beaver,01MV01:1,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,185
+Beaver,01MV01:1,Retain John David Luthy - Court of Appeals of Utah,,,No,55
+Beaver,01MV01:1,Retain John David Luthy - Court of Appeals of Utah,,,Yes,188
+Beaver,01MV01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,52
+Beaver,01MV01:1,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,190
+Beaver,01MV01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,48
+Beaver,01MV01:1,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,194
+Beaver,01MV01:1,State House,70,DEM,Stacey D. Pendergraft,17
+Beaver,01MV01:1,State House,70,FWD,Zeno B. Parry,8
+Beaver,01MV01:1,State House,70,REP,Carl R. Albrecht,240
+Beaver,01MV01:1,State School Board,14,REP,Linda Hanks,234
+Beaver,01MV01:1,State Senate,28,DEM,Richard S Robillard,21
+Beaver,01MV01:1,State Senate,28,REP,Evan J Vickers,238
+Beaver,01MV01:1,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01MV01:1,U.S. House,3,UNA,Ayden Scott,5
+Beaver,01MV01:1,U.S. House,3,CON,Cassie Easley,20
+Beaver,01MV01:1,U.S. House,3,DEM,Kent S. Udell,22
+Beaver,01MV01:1,U.S. House,3,LIB,Michael R. Stoddard,7
+Beaver,01MV01:1,U.S. House,3,REP,Celeste Maloy,214
+Beaver,01MV01:2,Attorney,,,No,0
+Beaver,01MV01:2,Attorney,,,Yes,0
+Beaver,01MV01:2,Ballots Cast,,,,0
+Beaver,01MV01:2,Ballots Cast Blank,,,,0
+Beaver,01MV01:2,Beaver School Board 4,,,Joel M. Slade,0
+Beaver,01MV01:2,Constitutional Amendment A,,,Against,0
+Beaver,01MV01:2,Constitutional Amendment A,,,For,0
+Beaver,01MV01:2,Constitutional Amendment B,,,Against,0
+Beaver,01MV01:2,Constitutional Amendment B,,,For,0
+Beaver,01MV01:2,County Clerk/Auditor,,REP,Ginger McMullin,0
+Beaver,01MV01:2,County Commission Seat A,,REP,Jonathan L. Caldwell,0
+Beaver,01MV01:2,County Commission Seat B,,REP,Brandon Yardley,0
+Beaver,01MV01:2,County Sheriff,,REP,Cody V Black,0
+Beaver,01MV01:2,Registered Voters,,,,0
+Beaver,01MV01:2,Retain Amy Jo Oliver - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain Amy Jo Oliver - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,Retain David Ned Mortensen - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain David Ned Mortensen - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,Retain Eric Russell Gentry,,,No,0
+Beaver,01MV01:2,Retain Eric Russell Gentry,,,Yes,0
+Beaver,01MV01:2,Retain Gregory Keith Orme - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain Gregory Keith Orme - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,Retain Jay Winward,,,No,0
+Beaver,01MV01:2,Retain Jay Winward,,,Yes,0
+Beaver,01MV01:2,Retain Jill M. Pohlman - Supreme Court of Utah,,,No,0
+Beaver,01MV01:2,Retain Jill M. Pohlman - Supreme Court of Utah,,,Yes,0
+Beaver,01MV01:2,Retain John David Luthy - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain John David Luthy - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain Michele M. Christiansen Forster - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,Retain Ryan M. Harris - Court of Appeals of Utah,,,No,0
+Beaver,01MV01:2,Retain Ryan M. Harris - Court of Appeals of Utah,,,Yes,0
+Beaver,01MV01:2,State House,70,DEM,Stacey D. Pendergraft,0
+Beaver,01MV01:2,State House,70,FWD,Zeno B. Parry,0
+Beaver,01MV01:2,State House,70,REP,Carl R. Albrecht,0
+Beaver,01MV01:2,State School Board,14,REP,Linda Hanks,0
+Beaver,01MV01:2,State Senate,28,DEM,Richard S Robillard,0
+Beaver,01MV01:2,State Senate,28,REP,Evan J Vickers,0
+Beaver,01MV01:2,U.S. House,3,UNA,Adonis Hooslyn,0
+Beaver,01MV01:2,U.S. House,3,UNA,Ayden Scott,0
+Beaver,01MV01:2,U.S. House,3,CON,Cassie Easley,0
+Beaver,01MV01:2,U.S. House,3,DEM,Kent S. Udell,0
+Beaver,01MV01:2,U.S. House,3,LIB,Michael R. Stoddard,0
+Beaver,01MV01:2,U.S. House,3,REP,Celeste Maloy,0

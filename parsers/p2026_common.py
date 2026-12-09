@@ -21,10 +21,12 @@ from pathlib import Path
 # --------------------------------------------------------------------------- #
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SOURCES_DIR = Path.home() / "code" / "openelections-sources-ut" / "2026 Primary Election"
+ELECTION_TYPE = os.environ.get("UT_ELECTION", "general")  # "primary" or "general"
+SOURCES_DIR = Path.home() / "code" / "openelections-sources-ut" / (
+    "2026 Primary Election" if ELECTION_TYPE == "primary" else "2026 General Election")
 OUT_DIR = REPO_ROOT / "2026" / "counties"
 CACHE_DIR = REPO_ROOT / ".paddleocr_cache"
-ELECTION_DATE = "20260623"
+ELECTION_DATE = "20260623" if ELECTION_TYPE == "primary" else "20261103"
 
 # Minimum embedded-text chars to consider a PDF digitally-generated (no OCR).
 TEXT_CHAR_THRESHOLD = 50
@@ -60,7 +62,7 @@ PARTY_MAP = {
     "NONPARTISAN": "", "UNAFFILIATED": "", "": "",
 }
 
-ALLOWED_PARTIES = {"REP", "DEM", "LIB", "IAP", "CON", "UUP", "IND", "GRN", "NP", ""}
+ALLOWED_PARTIES = {"REP", "DEM", "LIB", "IAP", "CON", "UUP", "IND", "GRN", "NP", "FWD", "UNA", "UFP", ""}
 
 
 def normalize_party(raw):
@@ -417,7 +419,7 @@ def county_paths(county):
     """Return (county_csv, precinct_csv) output paths for a normalized county.
     Naming: 20260623__ut__primary__<county>__county.csv / __precinct.csv
     (double-underscore separators throughout)."""
-    base = f"{ELECTION_DATE}__ut__primary__{county}"
+    base = f"{ELECTION_DATE}__ut__{ELECTION_TYPE}__{county}"
     return OUT_DIR / f"{base}__county.csv", OUT_DIR / f"{base}__precinct.csv"
 
 
@@ -529,7 +531,9 @@ def reconcile(county, county_csv, precinct_csv, verbose=True):
 def _letters(s):
     """Lowercase letters only, spaces/punctuation stripped — for fuzzy
     space-loss comparison (e.g. 'Danielgardner' vs 'DanielGardner')."""
-    return re.sub(r"[^a-z]", "", (s or "").lower())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "")
+    return re.sub(r"[^a-z]", "", s.lower())
 
 
 def reconcile_candidate_names(rows, county_csv):
@@ -575,6 +579,61 @@ def reconcile_candidate_names(rows, county_csv):
                     fixed += 1
         fixed_rows.append(r)
     return fixed_rows, fixed
+
+
+def repair_against_summary(rows, county_csv, cutoff=0.85):
+    """Fix OCR damage in precinct rows by matching against the county summary:
+    (1) a contest (office, district) the summary doesn't have is replaced by
+    the closest summary contest (e.g. 'J.S. House' -> 'U.S. House');
+    (2) a candidate that isn't in the matched summary contest is replaced by
+    the closest summary candidate (accent/space/letter-noise variants) and
+    takes that candidate's party.  Returns (rows, n_office_fixes, n_cand_fixes)."""
+    import difflib
+    crows = _read_csv(county_csv)
+    _META = {REGISTERED_VOTERS, BALLOTS_CAST, BALLOTS_CAST_BLANK}
+    contests = {}
+    for r in crows:
+        key = (r["office"], str(r["district"]))
+        contests.setdefault(key, {})
+        if r["office"] not in _META and r["candidate"] not in ("Over Votes", "Under Votes", ""):
+            contests[key][r["candidate"]] = r["party"]
+    labels = {f"{o} {d}".strip().lower(): k for k, d in ((k, k[1]) for k in contests) for o in [k[0]]}
+    keys_cache = {}
+    n_off = n_cand = 0
+    out = []
+    for r in rows:
+        key = (r["office"], str(r["district"]))
+        if key not in contests:
+            if key not in keys_cache:
+                lab = f"{key[0]} {key[1]}".strip().lower()
+                m = difflib.get_close_matches(lab, list(labels), n=1, cutoff=cutoff)
+                keys_cache[key] = labels[m[0]] if m else None
+            nk = keys_cache[key]
+            if nk:
+                r = dict(r)
+                r["office"], r["district"] = nk
+                key = nk
+                n_off += 1
+        cands = contests.get(key)
+        cand = r["candidate"]
+        if cands and cand and cand not in cands and cand not in ("Over Votes", "Under Votes") \
+                and r["office"] not in _META:
+            lc = _letters(cand)
+            hit = [c for c in cands if _letters(c) == lc]
+            if not hit and set(cands) in ({"Yes", "No"}, {"For", "Against"}):
+                for c in cands:   # 't. NO' / 'iYES' style garble: match on the word's tail
+                    if lc.endswith(_letters(c)) and not any(lc.endswith(_letters(o)) for o in cands if o != c):
+                        hit = [c]
+                        break
+            if not hit:
+                hit = difflib.get_close_matches(cand, list(cands), n=1, cutoff=cutoff)
+            if len(hit) == 1:
+                r = dict(r)
+                r["candidate"] = hit[0]
+                r["party"] = cands[hit[0]]
+                n_cand += 1
+        out.append(r)
+    return out, n_off, n_cand
 
 
 # --------------------------------------------------------------------------- #
